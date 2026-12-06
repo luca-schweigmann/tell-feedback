@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ohne GitHub-Konto melden (usetell.app)
+    url: https://usetell.app/support/#melden
+    about: Bug oder Idee direkt über das anonyme Formular auf usetell.app senden.
+  - name: Support per Mail
+    url: mailto:luca@schweigmann.ai?subject=Tell%20Support
+    about: Für private Rückfragen, die nicht öffentlich stehen sollen.

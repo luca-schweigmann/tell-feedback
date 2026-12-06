@@ -1,0 +1,23 @@
+name: Idee oder Wunsch
+description: Ein Wunsch, Workflow oder eine Verbesserung für Tell.
+labels: ["idea", "triage"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Plattform
+      options:
+        - Alle Plattformen
+        - macOS
+        - iPhone (iOS)
+        - Linux
+        - Windows
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Was wünschst du dir?
+      description: Welches Problem soll es lösen oder wie sieht dein Ablauf aus?
+    validations:
+      required: true

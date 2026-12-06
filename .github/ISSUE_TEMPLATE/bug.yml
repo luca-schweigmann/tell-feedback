@@ -1,0 +1,40 @@
+name: Bug melden
+description: Etwas in Tell funktioniert nicht wie erwartet.
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bitte teile **keine** vertraulichen Diktattexte, Passwörter oder privaten Aufnahmen.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Plattform
+      options:
+        - macOS
+        - iPhone (iOS)
+        - Linux
+        - Windows
+        - Website (usetell.app)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tell-Version & System
+      placeholder: "z. B. Tell 5.5.1, macOS 15.3 (M3)"
+    validations:
+      required: true
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: Was ist passiert?
+      description: Kurz beschreiben, was du getan hast und was passiert ist (oder erwartet wurde).
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnose / Fehlermeldung (optional)
+      description: Z. B. Ausgabe von `tell doctor` oder exakte Fehlermeldung (ohne Diktattexte).
+      render: text
